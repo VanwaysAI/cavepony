@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cavepony",
+  "description": "Compact fixed rules for minimal, clear, verified work.",
+  "owner": {
+    "name": "Cavepony contributors"
+  },
+  "plugins": [
+    {
+      "name": "cavepony",
+      "description": "Durable quality constraints without prescribed steps.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
